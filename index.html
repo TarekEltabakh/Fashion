@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Styles and Trends</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="backdrop-grid"></div>
+
+  <nav class="top-nav">
+    <a href="#home" class="logo">Trend Muse</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#trends">Trends</a>
+      <a href="#style-lab">Style Lab</a>
+      <a href="#comments">Comments</a>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <p class="eyebrow">Fashion Intelligence</p>
+    <h1><span id="typedTitle"></span><span class="cursor">|</span></h1>
+    <p class="subtitle">
+      Explore evolving fashion aesthetics, discover styling ideas, and join conversations with style enthusiasts.
+    </p>
+    <button id="exploreBtn" class="cta-btn">Start Exploring</button>
+  </header>
+
+  <main>
+    <section id="trends" class="panel outlined">
+      <div class="section-head">
+        <h2>Live Trend Feed</h2>
+        <p>Keep scrolling for more trend cards. New cards load automatically.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="street">Streetwear</button>
+        <button class="filter-btn" data-filter="minimal">Minimal</button>
+        <button class="filter-btn" data-filter="vintage">Vintage</button>
+        <button class="filter-btn" data-filter="runway">Runway</button>
+      </div>
+
+      <div class="trend-grid" id="trendGrid"></div>
+      <p id="feedStatus" class="feed-status">Loading trend cards...</p>
+    </section>
+
+    <section id="style-lab" class="panel split outlined">
+      <div>
+        <h2>Style Lab Formula</h2>
+        <ol>
+          <li>Select one structure piece: blazer, coat, or vest.</li>
+          <li>Add one fluid item to soften the silhouette.</li>
+          <li>Finish with one bold texture for personality.</li>
+        </ol>
+      </div>
+      <div class="spotlight-card outlined">
+        <h3>Quick Prompt</h3>
+        <p id="spotlightText">Pair a sharp jacket with washed denim and clean leather loafers.</p>
+        <button id="nextTipBtn" class="ghost-btn">Next Styling Tip</button>
+      </div>
+    </section>
+
+    <section id="comments" class="panel outlined comments-panel">
+      <h2>Comments</h2>
+      <p>Share your current favorite fashion trend.</p>
+
+      <form id="commentForm" class="comment-form">
+        <input id="nameInput" type="text" placeholder="Your name" maxlength="32" required />
+        <textarea id="commentInput" rows="4" placeholder="Write your comment" maxlength="280" required></textarea>
+        <button type="submit" class="cta-btn">Post Comment</button>
+      </form>
+
+      <div id="commentList" class="comment-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for style discovery and conversation.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
